@@ -34,10 +34,3 @@ From concept → launch → scale, I deliver **production-ready, full-stack AI s
 
 ## 🏆 Industries Served
 Healthcare | SaaS | E-commerce | FinTech | Real Estate | Education | Travel  
-
----
-
-## 📫 Let’s Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/your-link)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-black?style=flat&logo=firefox)](https://yourwebsite.com)  
-[![Email](https://img.shields.io/badge/Email-white?style=flat&logo=gmail)](mailto:your-email@example.com)  
